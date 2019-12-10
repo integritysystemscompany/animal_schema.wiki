@@ -1,1 +1,1 @@
-Welcome to the animal_schema wiki!
+You will find here a brief summary of the meetings we have. 
