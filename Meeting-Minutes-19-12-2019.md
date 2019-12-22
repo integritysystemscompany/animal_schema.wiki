@@ -11,5 +11,6 @@ Date – 19th December, 2019, 11-12 AEST
 4. Des Bowler had a question that most of the life data attributes are time dependent and make sense only in a given point in time. Is there a better way of capturing these attributes with a time stamp? Currently, though the schema allows to capture attributes that change over a period of time as Events, there is practically no easy answer to the question yet.
 
 For those of you who missed the webinar on 19th December, the audio recording can be [here](https://github.com/integritysystemscompany/animal_schema/tree/master/Meeting%20Recordings)
+
 Next webinar related to Weights, Condition Scores and related events is planned for January 16th , 2020.
 
