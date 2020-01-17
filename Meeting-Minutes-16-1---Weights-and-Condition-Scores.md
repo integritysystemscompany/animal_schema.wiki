@@ -12,7 +12,8 @@ Please find below the meeting minutes, which are also documented in GitHub Wiki 
 6.	Score object should have a reference to a scheme for identifying the scoring attributes
 7.	Reviewed the list of issues raised. 
 
-For those of you who missed the webinar, the Audio recording can be accessed in GitHub
+For those of you who missed the webinar, the Audio recording can be accessed in GitHub.
+
 Next webinar related to Health Treatments and related Events is planned for January 30th , 2020.
 
 Regards,
