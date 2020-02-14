@@ -1,4 +1,3 @@
-Thank you for joining and participating in the webinar yesterday 13-February on Animal Movements and Registrations. 
 Please find below the meeting minutes, which are also documented in GitHub Wiki pages Meeting Minutes 13 February
 1.	The webinar was very useful with some very good feedback and suggestions from the participants.
 2.	Summarized the open issues related to Weights and Condition Scores.
@@ -13,4 +12,4 @@ Please find below the meeting minutes, which are also documented in GitHub Wiki 
 5.	In LotDetailtype object, the units for the selling basis should be separate as different items could be sold differently. 
 6.	Should consumption be split out into eaten on or off-farm, which can have tax ramifications?
 For those of you who missed the webinar, the Audio recording can be accessed in GitHub.
-The next webinar is planned for February 27th, 2020. Please vote by COB Feb 17th to indicate your preference for the topic of discussion.
+The next webinar is planned for February 27th, 2020. 
