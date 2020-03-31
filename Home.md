@@ -18,11 +18,20 @@ Further contribution and participation is welcomed and encouraged.
 * You can review and record [issues](https://github.com/integritysystemscompany/animal_schema/issues) with suggestions for improvement. You will need a [GitHub account](https://github.com/join) to do this.
 * If you are have some experience of JSON Schema, you can [create your own Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) of this repository, propose changes and improvements, and submit these for review as a Pull Request.
 
+# Understanding the data model
+The data model for the ISC Animal Schema is based on, and extends the [ICAR](https://www.icar.org/) Animal Data Exchange working group data model. That data model can be found at https://github.com/adewg/ICAR. Recommendations from the ISC Animal Schema group are proposed to ICAR and merged into the ICAR model when accepted. Objects and attributes that do not form part of the ICAR Animal Data Exchange model remain as extensions in this repository.
+
+Objects in the ICAR data model (and hence this data model) fall into one of three main classifications:
+1. Objects that are intended to be fetched or delivered as **resources** (for instance, with HTTP GET or POST methods).
+2. Collections of resources
+3. Other types including objects and enumerations
+
+Although JSON Schema does not support inheritance, it does support including objects by use of the "allOf" keyword. ICAR resources (and hence ISC Animal Schema resources) are "inherited" from icarResource.json.
+* You can read about the [ICAR resource model](https://github.com/adewg/ICAR/wiki/Working-with-Resources) on the ICAR ADE Wiki.
+* You can also learn about the ISC Animal Schema extended resources and other objects.
+
 # Creating Services using the animal schema
 Notes go here
 
 # Consuming Services using the animal schema
-Notes go here
-
-# Understanding the object model
 Notes go here
