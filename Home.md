@@ -15,8 +15,8 @@ Over 30 people from 12 Australian companies and organisations volunteered to par
 You can [[find the meeting minutes here | Meeting Minutes]].
 
 Further contribution and participation is welcomed and encouraged.
-* You can review and record [issues](https://github.com/integritysystemscompany/animal_schema/issues) with suggestions for improvement. You will need a GitHub account to do this.
-* If you are have some experience of JSON Schema, you can create your own Fork of this repository, propose changes and improvements, and submit these for review as a Pull Request.
+* You can review and record [issues](https://github.com/integritysystemscompany/animal_schema/issues) with suggestions for improvement. You will need a [GitHub account](https://github.com/join) to do this.
+* If you are have some experience of JSON Schema, you can [create your own Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) of this repository, propose changes and improvements, and submit these for review as a Pull Request.
 
 # Creating Services using the animal schema
 Notes go here
