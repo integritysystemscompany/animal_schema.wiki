@@ -12,7 +12,7 @@ This project sought to deliver a common data dictionary, data schema, and a set 
 
 # Participation
 Over 30 people from 12 Australian companies and organisations volunteered to participate in the initial development of these data schemas. The development work was facilitated by [Rezare Systems](https://rezare.com/) and involved online workshops. Participants were sent links to draft documents prior to the meetings.
-You can find the meeting minutes here.
+You can [[find the meeting minutes here | Meeting Minutes]].
 
 Further contribution and participation is welcomed and encouraged.
 * You can review and record [issues](https://github.com/integritysystemscompany/animal_schema/issues) with suggestions for improvement. You will need a GitHub account to do this.
