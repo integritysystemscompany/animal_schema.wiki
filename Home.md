@@ -1,1 +1,28 @@
-Welcome to the animal_schema wiki!
+The pages in this Wiki will help you to learn about and use the ISC Animal Schema. It covers the following topics:
+1. Background - how this relates to other work
+2. Participation - meeting minutes, and how you can participate
+3. Creating services using the animal schema
+4. Consuming services using the animal schema
+5. Understanding the object model
+
+# Background
+Historically almost every exchange of data between different IT systems has involved a “translation” from the language and format of one system to another. Usually the burden for this translation was put on the end user. Systems would produce or require a file in a specific format and would leave the user to recode and reformat data - often through an intermediate form such as Microsoft Excel.
+
+This project sought to deliver a common data dictionary, data schema, and a set of extendable standard API definitions that could be used by software developers and vendors to implement modern data exchange that does not require users to export, manipulate, and import files.
+
+# Participation
+Over 30 people from 12 Australian companies and organisations volunteered to participate in the initial development of these data schemas. The development work was facilitated by [Rezare Systems](https://rezare.com/) and involved online workshops. Participants were sent links to draft documents prior to the meetings.
+You can find the meeting minutes here.
+
+Further contribution and participation is welcomed and encouraged.
+* You can review and record [issues](https://github.com/integritysystemscompany/animal_schema/issues) with suggestions for improvement. You will need a GitHub account to do this.
+* If you are have some experience of JSON Schema, you can create your own Fork of this repository, propose changes and improvements, and submit these for review as a Pull Request.
+
+# Creating Services using the animal schema
+Notes go here
+
+# Consuming Services using the animal schema
+Notes go here
+
+# Understanding the object model
+Notes go here
