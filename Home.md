@@ -28,7 +28,7 @@ Objects in the ICAR data model (and hence this data model) fall into one of thre
 
 Although JSON Schema does not support inheritance, it does support including objects by use of the "allOf" keyword. ICAR resources (and hence ISC Animal Schema resources) are "inherited" from icarResource.json.
 * You can read about the [ICAR resource model](https://github.com/adewg/ICAR/wiki/Working-with-Resources) on the ICAR ADE Wiki.
-* You can also learn about the ISC Animal Schema extended resources and other objects.
+* You can also learn about the [[ISC Animal Schema extended resources]] and other objects.
 
 # Creating Services using the animal schema
 Notes go here
